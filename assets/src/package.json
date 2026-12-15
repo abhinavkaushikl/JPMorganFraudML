@@ -1,0 +1,9 @@
+{
+  "name": "creditfrauddetection-banner-assets",
+  "private": true,
+  "description": "Portable regenerator for README banner/footer SVGs.",
+  "dependencies": {
+    "@fontsource/instrument-serif": "^5.1.0",
+    "@fontsource/courier-prime": "^5.1.0"
+  }
+}
